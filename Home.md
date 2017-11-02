@@ -2,12 +2,12 @@
 ## BrightBeacon SDK for Android 集成指南
 ---
 
-####### 1、将BRTSDK添加到工程libs文件夹；
+##### 1、将BRTSDK添加到工程libs文件夹；
 
 
 SDK下载：https://git.oschina.net/uareshine/BRTSDK
 	
-####### 2、配置AndroidManifest.xml文件
+##### 2、配置AndroidManifest.xml文件
 
 	
  	<!-- BRTSDK需要的权限. -->
@@ -182,7 +182,6 @@ config.setMinor(5678);
 conn.writeBeacon(config);
 
 如果设备参数更新完成, connectionListener 对象的 void onBeaconWrite(BRTBeacon beacon, int statusn)方法会被调用;
-
 
 
 
