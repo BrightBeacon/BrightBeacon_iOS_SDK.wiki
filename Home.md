@@ -1,6 +1,7 @@
 
 ## BrightBeacon SDK for Android 集成指南
 ---
+
 ####### 1、将BRTSDK添加到工程libs文件夹；
 
 
